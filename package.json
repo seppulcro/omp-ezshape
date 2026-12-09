@@ -1,0 +1,18 @@
+{
+	"name": "omp-ezshape",
+	"version": "1.2.0",
+	"description": "Composer shapes from a config file (~/.omp/agent/ezshape.json), with a debug overlay of the whole layout and every option",
+	"type": "module",
+	"omp": {
+		"extensions": [
+			"./src/index.ts"
+		],
+		"settings": {
+			"debugShortcut": {
+				"type": "string",
+				"default": "ctrl+alt+w",
+				"description": "Shortcut that opens the debug overlay: the layout as nested boxes and every option with a preview (restart omp after changing)"
+			}
+		}
+	}
+}
